@@ -364,11 +364,13 @@ profiles: {
         "Choose targeted therapeutic massage or deep tissue massage if you want firmer pressure or focused work on stubborn tension.",
       safetyNote:
         "If you are pregnant, have recent injuries, a medical condition, or are unsure whether massage is appropriate, consult a qualified healthcare professional before booking.",
-      items: [
-        { name: "60 min", price: "$120" },
-        { name: "90 min", price: "$180" },
-        { name: "120 min", price: "$240" },
-      ],
+      
+items: [
+  { name: "60 min", price: "$140" },
+  { name: "90 min", price: "$200" },
+  { name: "120 min", price: "$260" },
+],
+
       faqs: [
         {
           question: "What is the difference between Essential Relaxation Massage and Targeted Therapeutic Massage?",
